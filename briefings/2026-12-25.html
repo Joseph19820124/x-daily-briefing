@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>X 語音簡報 · 2026-12-25</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0f0f13;color:#e4e4e7;font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.7}
+.wrap{max-width:820px;margin:0 auto;padding:24px 16px 64px}
+a{color:#a78bfa}
+.back{text-decoration:none;font-size:14px}
+h1{font-size:26px;margin:16px 0 4px}
+.meta{color:#a1a1aa;font-size:14px;margin-bottom:20px}
+.player{position:sticky;top:0;z-index:5;background:#1a1a22;border:1px solid #2e2e3a;border-radius:12px;padding:16px;margin-bottom:28px}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button,select{background:#2a2a36;color:#e4e4e7;border:1px solid #3f3f4e;border-radius:8px;padding:8px 14px;font-size:14px;cursor:pointer}
+button.primary{background:#7c3aed;border-color:#7c3aed;color:#fff}
+button:hover{border-color:#a78bfa}
+.bar{height:6px;background:#2a2a36;border-radius:3px;margin:14px 0 8px;overflow:hidden}
+#progress{height:100%;width:0;background:#a78bfa;transition:width .3s}
+.status{display:flex;gap:12px;font-size:13px;color:#a1a1aa}
+#currentText{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+h2{font-size:18px;color:#a78bfa;margin:30px 0 12px}
+.item{display:flex;gap:12px;background:#17171e;border:1px solid #26262f;border-radius:10px;padding:12px 14px;margin-bottom:8px;cursor:pointer;scroll-margin:190px 0 40px}
+.item:hover{border-color:#7c3aed}
+.item.active{border-color:#a78bfa;background:#231c38}
+.num{color:#a78bfa;font-weight:700;min-width:24px}
+.text{flex:1;min-width:0;overflow-wrap:anywhere}
+.src{font-size:12px;white-space:nowrap;text-decoration:none;align-self:center}
+.summary-box{margin-top:36px;background:#1d1730;border:1px solid #7c3aed;border-radius:12px;padding:18px}
+.summary-box h2{margin-top:0}
+.stats{color:#a1a1aa;font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← 返回簡報列表</a>
+<h1>📋 X 每日語音簡報</h1>
+<div class="meta">2026-12-25 · 共 51 條 · 資料更新：台北時間 14:16</div>
+
+<div class="player">
+<div class="controls">
+<button class="primary" onclick="playAll()">▶ 全部播放</button>
+<button id="pauseBtn" onclick="togglePause()">⏸ 暫停</button>
+<button onclick="stopAll()">⏹ 停止</button>
+<select id="speed" onchange="changeSpeed()" aria-label="播放速度">
+<option value="0.8">0.8×</option>
+<option value="1.0" selected>1.0×</option>
+<option value="1.2">1.2×</option>
+<option value="1.5">1.5×</option>
+</select>
+</div>
+<div class="bar"><div id="progress"></div></div>
+<div class="status"><span id="currentText">點擊「全部播放」或任一條目開始</span><span id="counter">0 / 51</span></div>
+</div>
+
+<h2>🌐 國際、政治與社會</h2>
+<div class="item" data-id="2136253123748323602" onclick="playItem(this, 0)"><span class="num">1</span><span class="text">Reuters（@Reuters）報導 Peru 南部山崩死亡人數升至 64 人；屬媒體報導。</span></div>
+<div class="item" data-id="2136306874987495810" onclick="playItem(this, 1)"><span class="num">2</span><span class="text">Punjab Kesari（@punjabkesari）報導 Himachal Pradesh 的 Chamba 與 Dalhousie 發生規模 4.8 地震；屬媒體報導。</span></div>
+<div class="item" data-id="2136308503488926082" onclick="playItem(this, 2)"><span class="num">3</span><span class="text">Bridging News（@BridgingNews_）報導 Bangladesh 12 月 24 日表示已簽約向中國購買 20 架 J-10CE 戰機，預算約 23 億美元；屬媒體報導。</span></div>
+<div class="item" data-id="2136170750184976833" onclick="playItem(this, 3)"><span class="num">4</span><span class="text">شبكة فلسطين للحوار（@paldf）稱 Gaza City 中部空襲後民眾聚集時又遭第二次空襲，居民陷入恐慌；屬單方說法。</span></div>
+<div class="item" data-id="2136230136106381336" onclick="playItem(this, 4)"><span class="num">5</span><span class="text">Milenio Televisión（@mileniotv）報導 Jalisco 檢察署要求撤銷作家 Sergio Jesús 因作品《Expediente Is 34:14》被控美化犯罪的案件；屬媒體報導。</span></div>
+<div class="item" data-id="2136324824091992568" onclick="playItem(this, 5)"><span class="num">6</span><span class="text">Murtaza Solangi（@murtazasolangi）表示 President Zardari 呼籲青年使用 AI 與科技但不要犧牲價值觀；屬轉述。</span></div>
+<div class="item" data-id="2136327328947200472" onclick="playItem(this, 6)"><span class="num">7</span><span class="text">DCP East Delhi（@DCPEastDelhi）表示 Delhi Police 炸彈處理小組在 Anand Vihar ISBT、Akshardham 等地進行安全檢查；屬官方說法。</span></div>
+<div class="item" data-id="2136312259991466140" onclick="playItem(this, 7)"><span class="num">8</span><span class="text">DCP East Delhi（@DCPEastDelhi）表示社區警務單位在 MCD 小學舉辦學生防身訓練；屬官方說法。</span></div>
+<div class="item" data-id="2136306210252980235" onclick="playItem(this, 8)"><span class="num">9</span><span class="text">The Paper 澎湃新闻（@thepapercn）報導成都一名聽障外送員衝進餐廳後廚滅火後悄然離開，老闆發影片尋人致謝；屬媒體報導。</span></div>
+<div class="item" data-id="2136219451078885703" onclick="playItem(this, 9)"><span class="num">10</span><span class="text">Fox News（@FoxNews）報導 NORAD 連續第 71 年追蹤聖誕老人的全球飛行；屬媒體報導。</span></div>
+<div class="item" data-id="2136092118137618905" onclick="playItem(this, 10)"><span class="num">11</span><span class="text">CGTN Europe（@CGTNEurope）報導 Kuala Lumpur 水族館潛水員扮成聖誕老人與魟魚和魚群共游；屬官方媒體報導。</span></div>
+<div class="item" data-id="2136275358328524878" onclick="playItem(this, 11)"><span class="num">12</span><span class="text">Ejército de Guatemala（@Ejercito_GT）表示叢林特種作戰旅為兒童舉辦活動並發放玩具與糖果；屬官方說法。</span></div>
+<div class="item" data-id="2136324886067061118" onclick="playItem(this, 12)"><span class="num">13</span><span class="text">صحيفة الخليج（@alkhaleej）報導 UAE 白天天氣溫和、夜間寒冷；屬媒體報導。</span></div>
+<div class="item" data-id="2136328478207496667" onclick="playItem(this, 13)"><span class="num">14</span><span class="text">China Xinhua News（@XHNews）介紹 15 歲加入紅軍、1934 年隨中央紅軍長征的 Liu Caixiang；屬官方媒體報導。</span></div>
+<div class="item" data-id="2136037906682982438" onclick="playItem(this, 14)"><span class="num">15</span><span class="text">Zhejiang, China（@izhejiang）介紹 Hangzhou 名菜 West Lake Vinegar Fish，廚師強調要問魚是否現殺；屬官方說法。</span></div>
+<div class="item" data-id="2136198348273004876" onclick="playItem(this, 15)"><span class="num">16</span><span class="text">World and Science（@WorldAndScience）分享 N11 星團的影像，展現年輕恆星塑造周遭環境的力量；屬轉述。</span></div>
+
+<h2>💰 市場與產業</h2>
+<div class="item" data-id="2136332876966735964" onclick="playItem(this, 16)"><span class="num">17</span><span class="text">Bloomberg（@business）報導中國財政部表示 2027 年將加快政府支出，讓財政政策更有效；屬媒體報導。</span></div>
+<div class="item" data-id="2136114715122102375" onclick="playItem(this, 17)"><span class="num">18</span><span class="text">WOLF Terminal（@WOLF_Terminal）轉述 CrowdStrike 共同創辦人 Dmitri Alperovitch 稱網路安全正面臨「末日」，「每個人都在被駭」；屬受訪說法。</span></div>
+<div class="item" data-id="2136076930843554234" onclick="playItem(this, 18)"><span class="num">19</span><span class="text">Benzinga（@Benzinga）報導 Buffett 的接班人現在掌控 3,570 億美元現金；屬媒體報導。</span></div>
+<div class="item" data-id="2136299560712732723" onclick="playItem(this, 19)"><span class="num">20</span><span class="text">Furkan Gözükara（@FurkanGozukara）轉述 Ed Zitron 稱 Microsoft、Google、Meta、Amazon 與 Oracle 資本支出逾 1.4 兆美元卻未定義 AI 營收；屬受訪觀點。</span></div>
+<div class="item" data-id="2136179102839193831" onclick="playItem(this, 20)"><span class="num">21</span><span class="text">Harvard Business Review（@HarvardBiz）表示新創極端成功的機率隨創辦人年齡上升；屬媒體報導。</span></div>
+<div class="item" data-id="2136178884726943894" onclick="playItem(this, 21)"><span class="num">22</span><span class="text">PCMag（@PCMag）測試各類智慧眼鏡，從 AI 助理、內建相機到 AR 顯示與穿戴式私人螢幕；屬媒體報導。</span></div>
+<div class="item" data-id="2136314766402420917" onclick="playItem(this, 22)"><span class="num">23</span><span class="text">PCMag（@PCMag）評測 XReal Aura，稱其空間運算體驗出色、輕巧且支援完整 Android app；屬媒體報導。</span></div>
+<div class="item" data-id="2136280908504441195" onclick="playItem(this, 23)"><span class="num">24</span><span class="text">KP（@thisiskp_）認為每家公司本質上都是媒體公司，因此真誠地公開打造更加重要；屬個人觀點。</span></div>
+
+<h2>🧠 AI 模型與研究</h2>
+<div class="item" data-id="2136330436267622853" onclick="playItem(this, 24)"><span class="num">25</span><span class="text">Elon Musk（@elonmusk）稱數位超級智慧將在 2027 年在幾乎所有事情上超越幾乎所有人類；屬單方說法。</span></div>
+<div class="item" data-id="2136341180086706593" onclick="playItem(this, 25)"><span class="num">26</span><span class="text">星野ぽぽぽ（@hoshino_popopo_）表示 Kiro IDE、CLI、Crew 與 Web 都已可選用 Claude Sonnet 5.6；屬轉述。</span></div>
+<div class="item" data-id="2136244626894004230" onclick="playItem(this, 26)"><span class="num">27</span><span class="text">AI Toolbox（@aitoolboxnews）表示 OpenAI 自 12 月 14 日起，從 ChatGPT 的 Instant 對話也會消耗部分 Codex 額度；屬轉述。</span></div>
+<div class="item" data-id="2136336110993162288" onclick="playItem(this, 27)"><span class="num">28</span><span class="text">Links For Syzy（@mlk2568）整理四家 AI 大廠在 GitHub 開源的 Agent Skills 技能包；屬轉述。</span></div>
+<div class="item" data-id="2136056855457603847" onclick="playItem(this, 28)"><span class="num">29</span><span class="text">Agus（@Agusx1211）表示用 24 小時做出 AI 實驗室互相對戰、地圖可完全破壞的瀏覽器 RTS 遊戲《Command and Conquer: Singularity》；屬個人測試。</span></div>
+<div class="item" data-id="2136296498002268325" onclick="playItem(this, 29)"><span class="num">30</span><span class="text">KP（@thisiskp_）用 GPT 6.3 Astra 把 Dubai 做成《Game of Thrones》風格的發條城市片頭；屬個人測試。</span></div>
+<div class="item" data-id="2136319017552089318" onclick="playItem(this, 30)"><span class="num">31</span><span class="text">Dylan Knox（@dylannknox）表示 Seedance 2.6 已在 Dreamina 上線，Seedance 2.6 Flash 支援 480p；屬轉述。</span></div>
+<div class="item" data-id="2136322292854722560" onclick="playItem(this, 31)"><span class="num">32</span><span class="text">CGTN（@CGTNOfficial）回顧 2026 年人形機器人成為最酷的「新夥伴」；屬官方媒體報導。</span></div>
+<div class="item" data-id="2136268297004048579" onclick="playItem(this, 32)"><span class="num">33</span><span class="text">Peter Xing（@peterxing）整理 Microsoft 教育新聞，包括一名學生找到兩個軟體漏洞獲 2.5 萬美元；屬轉述。</span></div>
+<div class="item" data-id="2136329396600664501" onclick="playItem(this, 33)"><span class="num">34</span><span class="text">Bò Sữa（@bosua_handmade）轉述 @AveryChing 解釋為何讓 Solana 2,000 個驗證者改用雜湊式密碼學行不通；屬受訪觀點。</span></div>
+<div class="item" data-id="2136325317903913130" onclick="playItem(this, 34)"><span class="num">35</span><span class="text">Dr. Ganapathi Pulipaka（@gp_pulipaka）分享從 Xilinx FPGA 到 Raspberry Pi、以 Swift 實作 DQN 強化學習的經驗；技術分享。</span></div>
+<div class="item" data-id="2136335181221171385" onclick="playItem(this, 35)"><span class="num">36</span><span class="text">Baye（@waylybaye）表示 Opus 5.6 額度怎麼用都用不完又要重置，被 AI 累到；屬用戶回報。</span></div>
+<div class="item" data-id="2136335845275709607" onclick="playItem(this, 36)"><span class="num">37</span><span class="text">HD ast-grepper（@hd_nvim）表示 token 多到用不完，開 Claude 語音和 ChatGPT 語音對聊；屬個人分享。</span></div>
+
+<h2>🤖 個人代理</h2>
+<div class="item" data-id="2136322497473913207" onclick="playItem(this, 37)"><span class="num">38</span><span class="text">Ayaan Zaidi（@obviyus）表示 OpenClaw 推出 updater v2，解決過去更新困難的問題；屬開發者說法。</span></div>
+<div class="item" data-id="2136335175953052053" onclick="playItem(this, 38)"><span class="num">39</span><span class="text">Frank Y（@frankekn）表示現在只要對代理說 update openclaw，它就會更新自己所在的閘道；屬用戶回報。</span></div>
+<div class="item" data-id="2136316771971833930" onclick="playItem(this, 39)"><span class="num">40</span><span class="text">陈有数（@shshajs85）表示 Alma 把 Claude Code、Codex、pi 等代理排成聊天列表，MIT 開源後一晚獲 2,040 星；屬轉述。</span></div>
+<div class="item" data-id="2136326074174951798" onclick="playItem(this, 40)"><span class="num">41</span><span class="text">Benson（@BensonYU15）批評用最先進技術重建最古老的官僚制：代理報告「已完成」，客戶端的任務卻還掛著；屬個人觀點。</span></div>
+<div class="item" data-id="2136225106661986575" onclick="playItem(this, 41)"><span class="num">42</span><span class="text">famichu（@famichu）認為 Google 已有讓 Google Home 實現期待功能的所有硬體；屬個人觀點。</span></div>
+<div class="item" data-id="2136307725701414992" onclick="playItem(this, 42)"><span class="num">43</span><span class="text">Whole Mars Catalog（@wholemars）表示 Tesla Self-Driving 15 透過樹叢提前發現轉角來車而停下；屬用戶回報。</span></div>
+<div class="item" data-id="2136333104277258462" onclick="playItem(this, 43)"><span class="num">44</span><span class="text">Eiji Shinohara（@shinodogg）表示請 Muse 整理資料的方式簡潔又方便；屬用戶回報。</span></div>
+<div class="item" data-id="2136332322224161267" onclick="playItem(this, 44)"><span class="num">45</span><span class="text">QingYue（@YuLin807）詢問該買哪家 DeepSeek 服務來跑 pi 最划算；屬用戶回報。</span></div>
+
+<h2>🛠️ 開發工具</h2>
+<div class="item" data-id="2136332738273980469" onclick="playItem(this, 45)"><span class="num">46</span><span class="text">HsiangHui（@hsianghui）介紹 AgentScope Java 2.0，工具呼叫經過允許、需核准或拒絕的權限系統，並有型別化事件流；開源專案。</span></div>
+<div class="item" data-id="2136331130173608269" onclick="playItem(this, 46)"><span class="num">47</span><span class="text">k.goto（@365_step_tech）介紹結合 CDK 與 Terraform 優點的 cdkd；屬開發者說法。</span></div>
+<div class="item" data-id="2136325583130833066" onclick="playItem(this, 47)"><span class="num">48</span><span class="text">Ronald van Loon（@Ronald_vanLoon）分享以 Arduino 與 ESP32 自動灌溉的智慧溫室；屬轉述。</span></div>
+<div class="item" data-id="2136337405003358601" onclick="playItem(this, 48)"><span class="num">49</span><span class="text">布大叔 Brecht（@Brecht）表示新發的新聞稿獲 ミツケルPR 編輯推薦；屬個人分享。</span></div>
+<div class="item" data-id="2136311434778677461" onclick="playItem(this, 49)"><span class="num">50</span><span class="text">The YUNiversity（@The_YUNiversity）解釋英文「Break a leg」意為祝表演順利；學習資源。</span></div>
+<div class="item" data-id="2136334904027910457" onclick="playItem(this, 50)"><span class="num">51</span><span class="text">Yuji（@ynishimura0922）表示明年一定要加強英文，可能得換環境；屬個人分享。</span></div>
+
+<div class="summary-box">
+<h2>📝 今日總結</h2>
+<p id="summaryText">Peru 山崩死亡升至 64 人，Himachal Pradesh 發生規模 4.8 地震，Bangladesh 簽約購買 20 架 J-10CE，Gaza 又傳空襲。市場方面，中國將加快 2027 年財政支出，Alperovitch 稱網安面臨「末日」，Ed Zitron 質疑科技巨頭 1.4 兆美元資本支出。AI 方面，Musk 稱 2027 年超級智慧將超越幾乎所有人，Kiro 支援 Claude Sonnet 5.6，ChatGPT 對話會消耗 Codex 額度。代理方面，OpenClaw 推出 updater v2，Alma 開源後一晚 2,040 星；工具方面，AgentScope Java 2.0 發布。</p>
+<button onclick="playIndex(items.length)">🔊 朗讀總結</button>
+<p class="stats">共收集 346 條推文，篩選後 287 條候選，精選 51 條摘要。</p>
+</div>
+</div>
+
+<script>
+const synth = window.speechSynthesis;
+const items = Array.from(document.querySelectorAll('.item'));
+const summary = document.getElementById('summaryText').textContent;
+const pauseBtn = document.getElementById('pauseBtn');
+let current = -1;      // 目前條目；items.length 代表總結
+let continuous = false;
+let paused = false;
+let session = 0;       // 使已取消語音的回呼失效
+let rate = 1.0;
+let voices = [];
+let activeUtterance = null;
+
+function loadVoices() { voices = synth ? synth.getVoices() : []; }
+if (synth) { loadVoices(); synth.onvoiceschanged = loadVoices; }
+
+items.forEach(el => {
+  const a = document.createElement('a');
+  a.className = 'src';
+  a.href = 'https://x.com/i/status/' + el.dataset.id;
+  a.target = '_blank';
+  a.rel = 'noopener';
+  a.textContent = '原文 ↗';
+  a.addEventListener('click', e => e.stopPropagation());
+  el.appendChild(a);
+});
+
+function getVoice() {
+  if (!voices.length) loadVoices();
+  return voices.find(v => v.lang === 'zh-TW')
+    || voices.find(v => v.lang.replace('_', '-') === 'zh-TW')
+    || voices.find(v => v.lang.startsWith('zh'))
+    || null;
+}
+
+function setPaused(value) {
+  paused = value;
+  pauseBtn.textContent = value ? '▶ 繼續' : '⏸ 暫停';
+}
+
+function cancelSpeech() {
+  session++;
+  synth.cancel();
+  synth.resume();
+  setPaused(false);
+}
+
+function speak(text, index, onEnd) {
+  cancelSpeech();
+  const id = session;
+  current = index;
+  document.getElementById('currentText').textContent = text;
+  document.getElementById('counter').textContent = index < items.length ? (index + 1) + ' / ' + items.length : '總結';
+  document.getElementById('progress').style.width = Math.min(100, (index + 1) / items.length * 100) + '%';
+  items.forEach((el, i) => el.classList.toggle('active', i === index));
+  const target = items[index] || document.querySelector('.summary-box');
+  target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+  // 逐句朗讀，避免部分瀏覽器中斷過長的語音
+  const parts = text.replace(/（@[^）]*）/g, '').match(/[^。；]+[。；]?/g) || [text];
+  let n = 0;
+  function next() {
+    if (id !== session) return;
+    if (n >= parts.length) { onEnd(); return; }
+    const u = new SpeechSynthesisUtterance(parts[n++]);
+    const voice = getVoice();
+    if (voice) u.voice = voice;
+    u.lang = 'zh-TW';
+    u.rate = rate;
+    u.onend = next;
+    u.onerror = () => { if (id === session) stopAll(); };
+    activeUtterance = u;
+    synth.speak(u);
+  }
+  next();
+}
+
+function playAll() { continuous = true; playIndex(0); }
+
+function playIndex(i) {
+  if (!synth) {
+    document.getElementById('currentText').textContent = '此瀏覽器不支援語音朗讀';
+    return;
+  }
+  if (i > items.length) { stopAll(); return; }
+  const text = i === items.length ? '今日總結。' + summary : items[i].querySelector('.text').textContent;
+  speak(text, i, () => { if (continuous) playIndex(i + 1); else stopAll(); });
+}
+
+function togglePause() {
+  if (!synth || current < 0) return;
+  if (paused) synth.resume(); else synth.pause();
+  setPaused(!paused);
+}
+
+function stopAll() {
+  if (!synth) return;
+  cancelSpeech();
+  current = -1;
+  continuous = false;
+  items.forEach(el => el.classList.remove('active'));
+  document.getElementById('progress').style.width = '0';
+  document.getElementById('counter').textContent = '0 / ' + items.length;
+  document.getElementById('currentText').textContent = '已停止';
+}
+
+function playItem(el, idx) { continuous = false; playIndex(idx); }
+
+function changeSpeed() {
+  rate = parseFloat(document.getElementById('speed').value);
+  if (current >= 0) playIndex(current);
+}
+
+window.addEventListener('beforeunload', () => { if (synth) synth.cancel(); });
+</script>
+</body>
+</html>
